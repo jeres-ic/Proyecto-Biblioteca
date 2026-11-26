@@ -1,5 +1,4 @@
 package biblioteca.modelo;
-import java.util.*;
 /**
  * Representa a un docente que hereda las características y comportamientos de un socio. Posee un área de especializacion
  * y dispone de un plazo de préstamo de libros de cinco días, sujeto a modificaciones con condiciones de responsabilidad
