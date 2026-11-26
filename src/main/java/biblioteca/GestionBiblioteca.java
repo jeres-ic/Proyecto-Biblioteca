@@ -1,5 +1,6 @@
-package biblioteca.modelo;
+package biblioteca;
 import java.util.*;
+import biblioteca.modelo.*;
 
 /**
  * Programa principal del Sistema de Gestión de Biblioteca.
