@@ -1,4 +1,4 @@
-package biblioteca;
+package biblioteca.modelo;
 import java.util.ArrayList;
 import java.util.Calendar;
 

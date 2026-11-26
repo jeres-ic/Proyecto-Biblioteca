@@ -1,4 +1,4 @@
-package biblioteca;
+package biblioteca.modelo;
  
 /**
  * Excepción que se lanza cuando se intenta realizar una operación 

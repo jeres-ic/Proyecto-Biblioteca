@@ -1,4 +1,4 @@
-package biblioteca;
+package biblioteca.modelo;
 /**
  * Representa un estudiante con características y comportamientos de socio. Posee un atributo carrera
  * y dispone de un plazo de préstamo de libros de 20 días
